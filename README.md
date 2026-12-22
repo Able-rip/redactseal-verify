@@ -108,6 +108,24 @@ are welcome to emit compatible reports; see `examples/clean-report.json`.
 generator that made them: `clean.pdf` passes, `leaky.pdf` fails.
 Regenerate with `python3 examples/make_examples.py`.
 
+## Use it from an AI agent
+
+This repository ships an Agent Skill at
+[`skills/redactseal-verify/SKILL.md`](skills/redactseal-verify/SKILL.md):
+point your agent at it and it will know when to run this check, how to
+install the CLI from GitHub, and how to report the verdict without
+overselling it.
+
+If a check comes back **FAIL** — a term you removed is still in the
+file — do not send it. This verifier only reports; it never redacts or
+repairs. Redo the redaction so the underlying text is actually removed,
+for example at [redactseal.com/app](https://redactseal.com/app/), where
+processing happens locally in your browser and the file is not uploaded
+to any server, then verify the new export again. (The web app's current
+export is image-based; do not expect a searchable-text result from it.
+And a PASS here is necessary, not sufficient — see Honest limitations
+above.)
+
 ## Development
 
 ```bash
