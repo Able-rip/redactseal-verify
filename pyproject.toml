@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "redactseal-verify"
+version = "0.1.0"
+description = "Read-only verification that redacted terms are absent from a PDF. No upload, no modification, no telemetry."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["pdf", "redaction", "verification", "privacy", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Legal Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://redactseal.com"
+
+[project.scripts]
+redactseal-verify = "redactseal_verify.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

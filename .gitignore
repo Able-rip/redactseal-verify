@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+# A real terms file lists what you removed. Never commit one.
+terms.txt
+*.terms.txt

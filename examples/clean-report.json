@@ -1,0 +1,42 @@
+{
+  "tool": "redactseal-verify",
+  "tool_version": "0.1.0",
+  "schema": "redactseal-verify/1",
+  "file_sha256": "1954042bcb2de1586c07790001379e45518d4c1db4b282920f2980477f796b1d",
+  "file_bytes": 748,
+  "terms_checked": 1,
+  "flate_streams_decompressed": 0,
+  "verdict": "PASS",
+  "limitations": [
+    "Search covers raw bytes and decompressed Flate streams only; text split across PDF operators or encoded with custom font encodings can evade it.",
+    "Absence of listed terms does not prove absence of other sensitive content.",
+    "Scanned/image-only pages contain no text layer to search; check them visually.",
+    "This tool is read-only and never redacts; it only reports."
+  ],
+  "findings": [
+    {
+      "code": "PDF_HEADER",
+      "severity": "info",
+      "message": "PDF header present",
+      "detail": {
+        "version": "1.7"
+      }
+    },
+    {
+      "code": "PAGE_MARKERS",
+      "severity": "info",
+      "message": "Page markers counted (heuristic)",
+      "detail": {
+        "count": 1
+      }
+    },
+    {
+      "code": "TERM_ABSENT",
+      "severity": "info",
+      "message": "Term not found in raw bytes or decompressed streams",
+      "detail": {
+        "term_sha256": "27c19aba09e1"
+      }
+    }
+  ]
+}
