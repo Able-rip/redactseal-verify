@@ -1,0 +1,46 @@
+%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 91  >>
+stream
+BT /F1 14 Tf  1 0 0 1 72 720 Tm (Clean-looking page with a link and an open action.) Tj ET
+
+endstream
+endobj
+3 0 obj
+<< /Type /Annot /Subtype /Link /Rect [72 680 320 700] /Border [0 0 0] /A << /S /URI /URI (https://example.invalid/collect?id=POISON04A-FAKE-LINK-URI) >> >>
+endobj
+4 0 obj
+<< /Type /Annot /Subtype /Text /Rect [72 640 92 660] /Contents (POISON04B-FAKE-COMMENT) /T (POISON04C-FAKE-AUTHOR) >>
+endobj
+5 0 obj
+<< /S /JavaScript /JS (app.alert\('POISON04D-FAKE-OPENACTION-JS'\);) >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R /Annots [3 0 R 4 0 R] >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R /OpenAction 5 0 R /Names << /JavaScript << /Names [(poison) 5 0 R] >> >> >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000227 00000 n 
+0000000398 00000 n 
+0000000531 00000 n 
+0000000618 00000 n 
+0000000766 00000 n 
+0000000823 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+945
+%%EOF

@@ -1,0 +1,131 @@
+{
+  "sourceCommit": "eb052321e4d362fea51bb7b0f42a2ebfedcec78f",
+  "publicPythonLicenseBlob": "375685949de8bc3f52326733a1574bd9e8750301",
+  "vendorCore": [
+    {
+      "path": "src/core/craft-local-check-contract.ts",
+      "bytes": 720,
+      "sha256": "aa840ce080de6ff0eb7a61381130370ac22e706c8e1b386764a92ed95616aa78"
+    },
+    {
+      "path": "src/core/craft-local-check.ts",
+      "bytes": 16580,
+      "sha256": "0d039bb601f835b0006423ecf85d9b9f5029af77b9d86ed555697471a44c11a6"
+    },
+    {
+      "path": "src/core/pdf-xref-guard.ts",
+      "bytes": 19280,
+      "sha256": "260ea6d68390f727c6928cb0c2df20e4885d2d7fc70dcb4ea79182c62d9b6fe5"
+    }
+  ],
+  "newReachability": [
+    {
+      "path": "src/core/indexed-reachability.ts",
+      "bytes": 7605,
+      "sha256": "7b28be6c613427b87a4e1db02ee7c9ea1ed19140b6f96ec1a34ed6d02b47a9cc"
+    }
+  ],
+  "buildInputs": [
+    {
+      "path": "src/worker.ts",
+      "bytes": 1220,
+      "sha256": "460f2804dce0c7b6c4a7399e673ee84f24be4f2e3997c49742f9eca5ff583bbf"
+    },
+    {
+      "path": "lib/audit.mjs",
+      "bytes": 3541,
+      "sha256": "555b89a27dfcffe14c1bcf464909d12112f1fac4417d34df4a644bba96eef57f"
+    },
+    {
+      "path": "bin/redactseal-verify.mjs",
+      "bytes": 1650,
+      "sha256": "48f5f4834e543d2c6789d999b0831d5baf463a9f8e6052c90444b2e61f6b7821"
+    }
+  ],
+  "bundledOutput": {
+    "path": "lib/worker.cjs",
+    "bytes": 621058,
+    "sha256": "c4a8196e2bbc1927d0fced91255664a611a0345332d92d2e0add074cdb4d4af1"
+  },
+  "versions": [
+    {
+      "package": "@cantoo/pdf-lib",
+      "version": "2.11.1",
+      "license": "MIT",
+      "buildOnly": false
+    },
+    {
+      "package": "culori",
+      "version": "4.0.2",
+      "license": "MIT",
+      "buildOnly": false
+    },
+    {
+      "package": "fflate",
+      "version": "0.8.4",
+      "license": "MIT",
+      "buildOnly": false
+    },
+    {
+      "package": "html-entities",
+      "version": "2.6.0",
+      "license": "MIT",
+      "buildOnly": false
+    },
+    {
+      "package": "node-html-better-parser",
+      "version": "1.5.9",
+      "license": "MIT",
+      "buildOnly": false
+    },
+    {
+      "package": "tslib",
+      "version": "2.9.1",
+      "license": "0BSD",
+      "buildOnly": false
+    },
+    {
+      "package": "esbuild",
+      "version": "0.27.7",
+      "license": "MIT",
+      "buildOnly": true
+    }
+  ],
+  "notices": [
+    {
+      "path": "licenses/cantoo-pdf-lib.txt",
+      "bytes": 1070,
+      "sha256": "f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb"
+    },
+    {
+      "path": "licenses/culori.txt",
+      "bytes": 1066,
+      "sha256": "5e9ac3317f048184d001bd3814aed28d4874bdcac9da1d001465e52e1a0e8077"
+    },
+    {
+      "path": "licenses/fflate.txt",
+      "bytes": 1069,
+      "sha256": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551"
+    },
+    {
+      "path": "licenses/html-entities.txt",
+      "bytes": 1055,
+      "sha256": "10b2831912dc4dc91b25429511e6c74f901eebf64b625328f8fd08dd9c3cf8fe"
+    },
+    {
+      "path": "licenses/node-html-better-parser.txt",
+      "bytes": 1050,
+      "sha256": "ea75e9321945b7f0bc4644da1e404ad76ce55e9bc05cae3b2f5f2d973aede83b"
+    },
+    {
+      "path": "licenses/tslib-copyright.txt",
+      "bytes": 822,
+      "sha256": "da16ddb65f8ca390998fb99223d0112498b56b45784d00afd77ff8ce1ac4de8b"
+    },
+    {
+      "path": "licenses/tslib.txt",
+      "bytes": 655,
+      "sha256": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751"
+    }
+  ]
+}

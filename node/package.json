@@ -1,0 +1,39 @@
+{
+  "name": "redactseal-verify",
+  "version": "0.2.0-rc.2",
+  "description": "Local read-only bounded PDF leak triage. No document upload.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "redactseal-verify": "./bin/redactseal-verify.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/audit.d.mts",
+      "default": "./lib/audit.mjs"
+    }
+  },
+  "files": [
+    "bin",
+    "lib",
+    "src",
+    "licenses",
+    "SOURCE-PINS.json",
+    "README.md",
+    "LICENSE",
+    "SBOM.cdx.json"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "homepage": "https://redactseal.com/check-leak/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Able-rip/redactseal-verify.git",
+    "directory": "node"
+  },
+  "types": "./lib/audit.d.mts"
+}

@@ -1,0 +1,168 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:npm/redactseal-verify@0.2.0-rc.2",
+      "name": "redactseal-verify",
+      "version": "0.2.0-rc.2",
+      "purl": "pkg:npm/redactseal-verify@0.2.0-rc.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "redactseal:scope",
+        "value": "actual runtime bundle components only; build-only esbuild tracked in SOURCE-PINS.json; not a vulnerability scan"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cantoo/pdf-lib@2.11.1",
+      "name": "@cantoo/pdf-lib",
+      "version": "2.11.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40cantoo/pdf-lib@2.11.1",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "redactseal:bundle-input-files",
+          "value": "177"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/culori@4.0.2",
+      "name": "culori",
+      "version": "4.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/culori@4.0.2",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "redactseal:bundle-input-files",
+          "value": "129"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fflate@0.8.4",
+      "name": "fflate",
+      "version": "0.8.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/fflate@0.8.4",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "redactseal:bundle-input-files",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/html-entities@2.6.0",
+      "name": "html-entities",
+      "version": "2.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/html-entities@2.6.0",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "redactseal:bundle-input-files",
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/node-html-better-parser@1.5.9",
+      "name": "node-html-better-parser",
+      "version": "1.5.9",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/node-html-better-parser@1.5.9",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "redactseal:bundle-input-files",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tslib@2.9.1",
+      "name": "tslib",
+      "version": "2.9.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "0BSD"
+          }
+        }
+      ],
+      "purl": "pkg:npm/tslib@2.9.1",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "redactseal:bundle-input-files",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/redactseal-verify@0.2.0-rc.2",
+      "dependsOn": [
+        "pkg:npm/%40cantoo/pdf-lib@2.11.1",
+        "pkg:npm/culori@4.0.2",
+        "pkg:npm/fflate@0.8.4",
+        "pkg:npm/html-entities@2.6.0",
+        "pkg:npm/node-html-better-parser@1.5.9",
+        "pkg:npm/tslib@2.9.1"
+      ]
+    }
+  ]
+}
