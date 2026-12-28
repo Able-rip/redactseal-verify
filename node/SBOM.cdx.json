@@ -5,10 +5,10 @@
   "metadata": {
     "component": {
       "type": "application",
-      "bom-ref": "pkg:npm/redactseal-verify@0.2.0-rc.2",
+      "bom-ref": "pkg:npm/redactseal-verify@0.2.0-rc.3",
       "name": "redactseal-verify",
-      "version": "0.2.0-rc.2",
-      "purl": "pkg:npm/redactseal-verify@0.2.0-rc.2",
+      "version": "0.2.0-rc.3",
+      "purl": "pkg:npm/redactseal-verify@0.2.0-rc.3",
       "licenses": [
         {
           "license": {
@@ -154,7 +154,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:npm/redactseal-verify@0.2.0-rc.2",
+      "ref": "pkg:npm/redactseal-verify@0.2.0-rc.3",
       "dependsOn": [
         "pkg:npm/%40cantoo/pdf-lib@2.11.1",
         "pkg:npm/culori@4.0.2",

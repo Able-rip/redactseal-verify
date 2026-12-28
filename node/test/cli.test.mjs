@@ -48,3 +48,20 @@ test('batch risk outranks unknown and no source paths',()=>{
 test('default output explicitly states scope/limitation',()=>{
  const r=run([join(fixtures,'xref-01-table.pdf')]);assert.equal(r.status,0);assert.match(r.stdout,/NO_RISK_DETECTED/);assert.match(r.stdout,/Not a certificate/);assert.doesNotMatch(r.stdout,/xref-01-table/);
 });
+
+test('format json aliases preserve existing results and exit codes',()=>{
+ for(const file of ['xref-01-table.pdf','poison-01-under-black-box.pdf','aes-encrypted.pdf']){
+  const path=join(fixtures,file),prior=run(['--json',path]);
+  for(const flag of [['--format','json'],['--format=json']]){
+   const result=run([...flag,path]);assert.equal(result.status,prior.status);
+   assert.equal(result.stderr,'');assert.equal(result.stdout,prior.stdout);
+  }
+  assert.equal(run(['--format','text',path]).stdout,run([path]).stdout);
+ }
+});
+test('invalid, absent, or contradictory format refuses the input',()=>{
+ const path=join(fixtures,'xref-01-table.pdf');
+ for(const flags of [['--format'],['--format','xml'],['--format='],['--json','--format','text'],['--format=json','--format=text']]){
+  const r=run([...flags,path]);assert.equal(r.status,3);assert.equal(r.stderr,'');assert.doesNotMatch(r.stdout,/xref-01-table/);
+ }
+});

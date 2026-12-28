@@ -38,8 +38,8 @@
     },
     {
       "path": "bin/redactseal-verify.mjs",
-      "bytes": 1650,
-      "sha256": "48f5f4834e543d2c6789d999b0831d5baf463a9f8e6052c90444b2e61f6b7821"
+      "bytes": 2027,
+      "sha256": "9c2fcf9fcc7848291ed971a9129dfb90b4c42fab579c44bdbf856a728aebeef0"
     }
   ],
   "bundledOutput": {

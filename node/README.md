@@ -1,4 +1,4 @@
-# redactseal-verify (Node CLI 0.2.0-rc.2)
+# redactseal-verify (Node CLI 0.2.0-rc.3)
 
 **Did the redaction actually remove it? Check before you send.**
 
@@ -15,9 +15,10 @@ From an unpacked test package (not published to npm yet):
 ```sh
 node bin/redactseal-verify.mjs ./redacted.pdf
 node bin/redactseal-verify.mjs --json ./redacted.pdf
+node bin/redactseal-verify.mjs --format json ./redacted.pdf
 ```
 
-After this exact version is published, use `npx redactseal-verify@0.2.0-rc.2 ./redacted.pdf --json`.
+After this exact version is published, use `npx redactseal-verify@0.2.0-rc.3 ./redacted.pdf --json`.
 Install a pinned, reviewed local package in CI rather than dynamically downloading
 the latest package during a sensitive audit. On later offline runs use the
 installed executable.
@@ -38,6 +39,22 @@ The legacy Python command `redactseal-verify verify ... --terms-file ...`,
 its `redactseal-verify/1` schema and exit codes are unchanged. Use that separate
 CLI for known-term searches. A no-hit result in either interface is not a
 permission to share.
+
+## Six requested risk surfaces (category mapping)
+
+| Risk surface | Existing report category |
+|---|---|
+| RS-01 covered native text | `coveredText` |
+| RS-02 annotations and forms | `notes`, `details` |
+| RS-03 incremental history | `history` |
+| RS-04 document metadata | `details` |
+| RS-05 hidden native text | `hiddenText` |
+| RS-06 navigation and embedded content | `navigation`, `notes` |
+
+These are aggregate heuristic categories, not separate exhaustive RS-01–06 certifications.
+A category can be unknown. Individual mechanisms such as every possible XMP,
+AcroForm or JavaScript representation are not proven covered by this mapping.
+The existing nine-category JSON schema and exit precedence are unchanged.
 
 ## What is checked
 
