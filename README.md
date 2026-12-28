@@ -13,6 +13,31 @@ and anyone can copy them out. This tool is the 10-second check for that
 failure — and for the subtler ones, like a term surviving inside a
 compressed stream.
 
+## Choose the right CLI
+
+The rest of this README documents the existing **Python** term-audit CLI
+(Python 3.10+, `redactseal-verify verify ... --terms-file ...`). Its
+`redactseal-verify/1` report uses exit codes 0 (PASS or PASS_WITH_WARNINGS),
+1 (FAIL), and 2 (input/usage error).
+
+The separate **Node** read-only risk-triage CLI (Node.js 22+) is available
+as the [0.2.0-rc.2 npm prerelease](https://www.npmjs.com/package/redactseal-verify/v/0.2.0-rc.2)
+and lives in [`node/`](node/). For example:
+
+```sh
+npx redactseal-verify@0.2.0-rc.2 --json ./redacted.pdf
+```
+
+Node uses report schemas `redactseal-verify/2` and `redactseal-verify/batch/2`
+and different exit codes: 0 = no risk detected within completed supported
+checks, 2 = confirmed risk, 3 = unknown/unsupported/input failure (risk takes
+precedence over unknown in a batch). It does not perform known-term searches
+or OCR, redact or rewrite PDFs, or certify that all sensitive information is
+removed. Use the Python CLI separately for known-term checks. Neither CLI's
+no-risk/no-hit result proves that a PDF is safe to share. Review the output
+and redactions manually. Installation may require network access; the checks
+run locally. For sensitive audits, use a pinned, reviewed offline installation.
+
 ## Quick start
 
 No install needed, from a checkout. First generate the synthetic example PDFs (not stored in this repo):
